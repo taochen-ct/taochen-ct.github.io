@@ -61,6 +61,7 @@ export default defineConfig({
           { text: '容器管理', link: '/devops/docker/container' },
           { text: 'Dockerfile', link: '/devops/docker/dockerfile' },
           { text: 'Docker Compose', link: '/devops/docker/compose' },
+          { text: 'RustFS 多节点部署', link: '/devops/docker/rustfs' },
           { text: '多服务配置与统一管理', link: '/devops/docker/docker-compose-service-management' },
           { text: '多容器共享 hosts', link: '/devops/docker/docker-compose-shared-hosts-dns' },
           { text: '入口脚本与进程信号', link: '/devops/docker/docker-entrypoint-service-mode-and-signals' },

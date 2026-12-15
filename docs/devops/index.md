@@ -12,6 +12,7 @@ title: 运维与基础设施
 - [容器管理](/devops/docker/container)
 - [Dockerfile](/devops/docker/dockerfile)
 - [Docker Compose](/devops/docker/compose)
+- [RustFS 多节点分布式高可用部署](/devops/docker/rustfs)
 - [Docker 多服务配置与统一管理](/devops/docker/docker-compose-service-management)
 - [Docker Compose 多容器共享 hosts](/devops/docker/docker-compose-shared-hosts-dns)
 - [容器入口脚本：服务模式选择与进程信号管理](/devops/docker/docker-entrypoint-service-mode-and-signals)
