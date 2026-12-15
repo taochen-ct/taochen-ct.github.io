@@ -13,6 +13,8 @@ title: 运维与基础设施
 - [Dockerfile](/devops/docker/dockerfile)
 - [Docker Compose](/devops/docker/compose)
 - [常见问题](/devops/docker/error)
+- [镜像迁移（SSH）](/devops/docker/image-migration-over-ssh)
+- [悬空镜像与磁盘占用](/devops/docker/dangling-images-and-disk-usage)
 
 ## Linux
 
@@ -21,4 +23,13 @@ title: 运维与基础设施
 - [网络](/devops/linux/network)
 - [systemd](/devops/linux/systemd)
 
-Nginx、Shell 和部署自动化文章将在后续从实际排障记录中整理。
+## Nginx
+
+- [Nginx 技术笔记](/devops/nginx/)
+- [多前端路径前缀与 SPA 路由](/devops/nginx/multiple-spa-prefix-routing)
+
+## Shell
+
+- [sh 与 bash 的 pipefail 差异](/devops/shell/sh-vs-bash-pipefail)
+
+部署自动化文章将在后续从实际排障记录中整理。

@@ -32,6 +32,7 @@ export default defineConfig({
           { text: 'new 与 make', link: '/backend/go/new-and-make' },
           { text: '接口', link: '/backend/go/interface' },
           { text: '错误处理', link: '/backend/go/error' },
+          { text: 'CORS 中间件', link: '/backend/go/cors-middleware-not-applied' },
           { text: '数据库', link: '/backend/go/database' },
           { text: 'HTTP Client', link: '/backend/go/http-client' },
           { text: '泛型', link: '/backend/go/generics' },
@@ -64,12 +65,21 @@ export default defineConfig({
           { text: 'Dockerfile', link: '/devops/docker/dockerfile' },
           { text: 'Docker Compose', link: '/devops/docker/compose' },
           { text: '常见问题', link: '/devops/docker/error' },
+          { text: '镜像迁移（SSH）', link: '/devops/docker/image-migration-over-ssh' },
+          { text: '悬空镜像与磁盘占用', link: '/devops/docker/dangling-images-and-disk-usage' },
         ]},
         { text: 'Linux', collapsed: false, items: [
           { text: '概览', link: '/devops/linux/' },
           { text: '常用命令', link: '/devops/linux/commands' },
           { text: '网络', link: '/devops/linux/network' },
           { text: 'systemd', link: '/devops/linux/systemd' },
+        ]},
+        { text: 'Nginx', collapsed: false, items: [
+          { text: '概览', link: '/devops/nginx/' },
+          { text: '多前端路径前缀与 SPA 路由', link: '/devops/nginx/multiple-spa-prefix-routing' },
+        ]},
+        { text: 'Shell', collapsed: false, items: [
+          { text: 'sh 与 bash 的 pipefail 差异', link: '/devops/shell/sh-vs-bash-pipefail' },
         ]},
       ],
       '/engineering/': [
