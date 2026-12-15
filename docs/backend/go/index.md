@@ -1,131 +1,28 @@
 ---
-title: Overview
+title: Go
+description: Go 语言基础、数据库访问、HTTP 客户端、中间件、Gin 与 gRPC 实践
 ---
 
-# Golang
+# Go
 
-Go is a statically typed, compiled programming language designed for simplicity and high performance.
+Go 是静态类型、编译型语言，适合构建高并发的服务端程序。本分类收录语言基础与常见服务端工程实践。
 
-## Basic Commands
+## 文章目录
 
-```bash
-# Run program
-go run main.go
+### 语言基础
 
-# Build binary
-go build -o app main.go
+- [Go 语言基础](/backend/go/basics)：工具链与项目结构、new/make、接口、泛型、错误处理、Goroutine、Context 与垃圾回收。
 
-# Run tests
-go test ./...
+### 数据库与网络
 
-# Format code
-go fmt ./...
+- [数据库访问](/backend/go/database)
+- [数据库 Upsert 与函数返回值契约](/backend/go/database-upsert-and-error-handling)
+- [HTTP Client](/backend/go/http-client)
+- [HTTP 中间件与 ResponseWriter](/backend/go/http-responsewriter)
 
-# Get dependencies
-go get ./...
+### 框架与服务
 
-# Build and install
-go install
-
-# View documentation
-go doc fmt
-go doc http.ListenAndServe
-
-# Environment info
-go env
-go version
-```
-
-## Project Structure
-
-```
-myproject/
-├── go.mod          # Module definition
-├── go.sum          # Dependency checksums
-├── main.go         # Entry point
-├── pkg/            # Internal packages
-├── cmd/            # Application commands
-└── internal/       # Private packages
-```
-
-## Package Management
-
-```bash
-# Initialize module
-go mod init github.com/username/project
-
-# Add dependency
-go get github.com/pkg/errors
-
-# Update dependencies
-go get -u
-
-# Tidy module files
-go mod tidy
-
-# List dependencies
-go list -m all
-```
-
-## Common Packages
-
-| Package | Import | Purpose |
-|---------|--------|---------|
-| fmt | `fmt` | Formatting I/O |
-| os | `os` | OS operations |
-| io | `io` | I/O primitives |
-| time | `time` | Time operations |
-| strings | `strings` | String utilities |
-| json | `encoding/json` | JSON encoding |
-| http | `net/http` | HTTP server/client |
-| gorilla/mux | `github.com/gorilla/mux` | HTTP router |
-
-## Data Structures
-
-| Type | Syntax | Description |
-|------|--------|-------------|
-| Array | `var arr [5]int` | Fixed-size |
-| Slice | `s := []int{}` | Dynamic array |
-| Map | `m := map[string]int{}` | Key-value |
-| Struct | `type Person struct{}` | Custom type |
-
-## Error Handling
-
-```go
-// Return error
-func divide(a, b float64) (float64, error) {
-    if b == 0 {
-        return 0, errors.New("division by zero")
-    }
-    return a / b, nil
-}
-
-// Handle error
-result, err := divide(10, 0)
-if err != nil {
-    log.Fatal(err)
-}
-```
-
-## Concurrency
-
-```go
-// Goroutine
-go func() {
-    // async work
-}()
-
-// Channel
-ch := make(chan int)
-ch <- 10
-value := <-ch
-
-// WaitGroup
-var wg sync.WaitGroup
-wg.Add(1)
-go func() {
-    defer wg.Done()
-    // work
-}()
-wg.Wait()
-```
+- [Gin](/backend/go/gin)
+- [gRPC](/backend/go/grpc)
+- [CORS 中间件未生效排查](/backend/go/cors-middleware-not-applied)
+- [测试](/backend/go/testing)

@@ -1,4 +1,18 @@
-# nginx常用配置
+---
+title: Nginx
+description: Nginx 常用配置、反向代理、URI 重写与多前端路由
+---
+
+# Nginx
+
+Nginx 是高性能的 HTTP 和反向代理服务器。本页收录常用配置示例，以及反向代理与路由相关的实践文章。
+
+## 文章目录
+
+- [多前端路径前缀与 SPA 路由](/devops/nginx/multiple-spa-prefix-routing)
+- [Nginx 反向代理、URI 重写与静态资源路由](/devops/nginx/reverse-proxy-and-uri-rewriting)
+
+## 常用配置示例
 
 Nginx 是一个高性能的HTTP和反向代理服务器，以下是一些常见的Nginx配置示例，可以帮助你进行基本的服务器设置、负载均衡、SSL/TLS配置等。
 

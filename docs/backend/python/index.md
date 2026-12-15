@@ -1,174 +1,32 @@
 ---
-title: Overview
+title: Python
+description: Python 语言基础、FastAPI、SQLAlchemy、httpx、pytest、日志与工程实践
 ---
 
 # Python
 
-Python is a versatile, high-level programming language known for its readability and broad ecosystem.
+Python 是通用高级语言，常用于后端服务、数据处理和自动化。本分类收录语言基础与常用框架、工具链实践。
 
-## Basic Commands
+## 文章目录
 
-```bash
-# Run Python
-python script.py
+### 语言基础
 
-# Run with specific version
-python3 script.py
-python3.11 script.py
+- [Python 语言基础](/backend/python/basics)：常用语法、装饰器、上下文管理器与生成器、类型提示、垃圾回收与 Asyncio。
 
-# Interactive mode
-python -i
+### Web 与数据访问
 
-# Install package
-pip install requests
-pip install -r requirements.txt
+- [FastAPI](/backend/python/fastapi)
+- [FastAPI async 路由中执行同步代码](/backend/python/fastapi-sync-code-in-async-route)
+- [SQLAlchemy](/backend/python/sqlalchemy)
+- [httpx](/backend/python/httpx)
 
-# Virtual environment
-python -m venv venv
-source venv/bin/activate  # Linux/Mac
-venv\Scripts\activate     # Windows
+### 测试与工具链
 
-# Format code
-black .
-ruff check .
+- [pytest](/backend/python/pytest)
+- [Logging](/backend/python/logging)
+- [Poetry](/backend/python/poetry)
 
-# Type checking
-mypy .
-```
+### 问题排查
 
-## Project Structure
-
-```
-myproject/
-├── src/              # Source code
-├── tests/            # Test files
-├── venv/             # Virtual environment
-├── requirements.txt  # Dependencies
-├── setup.py          # Package config
-└── pyproject.toml    # Project config (modern)
-```
-
-## Data Types
-
-```python
-# Basic types
-x = 10          # int
-y = 3.14        # float
-name = "Alice"  # str
-is_active = True  # bool
-
-# Collections
-numbers = [1, 2, 3]        # list
-coords = (1, 2)            # tuple
-data = {"key": "value"}    # dict
-unique = {1, 2, 3}        # set
-```
-
-## Control Flow
-
-```python
-# Conditionals
-if x > 10:
-    print("big")
-elif x > 5:
-    print("medium")
-else:
-    print("small")
-
-# Loops
-for item in items:
-    print(item)
-
-while condition:
-    break/continue
-```
-
-## Functions
-
-```python
-def greet(name, greeting="Hello"):
-    return f"{greeting}, {name}!"
-
-# Lambda
-square = lambda x: x ** 2
-
-# Type hints
-def process(items: list[int]) -> int:
-    return sum(items)
-```
-
-## Classes
-
-```python
-class Person:
-    def __init__(self, name: str):
-        self.name = name
-
-    def greet(self) -> str:
-        return f"Hello, {self.name}"
-
-# Inheritance
-class Student(Person):
-    def __init__(self, name: str, grade: int):
-        super().__init__(name)
-        self.grade = grade
-```
-
-## Error Handling
-
-```python
-try:
-    result = risky_operation()
-except ValueError as e:
-    print(f"Error: {e}")
-except (TypeError, KeyError):
-    print("Other error")
-finally:
-    cleanup()
-
-# Custom exception
-class MyError(Exception):
-    pass
-```
-
-## File Operations
-
-```python
-# Read
-with open("file.txt", "r") as f:
-    content = f.read()
-
-# Write
-with open("file.txt", "w") as f:
-    f.write("content")
-
-# Context manager
-with open("a.txt") as a, open("b.txt") as b:
-    pass
-```
-
-## Comprehensions
-
-```python
-# List comprehension
-squares = [x**2 for x in range(10)]
-
-# Dict comprehension
-word_lengths = {word: len(word) for word in words}
-
-# Generator
-gen = (x**2 for x in range(1000))
-```
-
-## Common Libraries
-
-| Library | Purpose |
-|---------|---------|
-| `requests` | HTTP client |
-| `json` | JSON handling |
-| `datetime` | Date/time |
-| `pathlib` | File paths |
-| `asyncio` | Async programming |
-| `functools` | Functional tools |
-| `itertools` | Iterator tools |
-| `collections` | Specialized containers |
+- [Jupyter 中文文件名乱码](/backend/python/jupyter-chinese-filename-encoding)
+- [多分隔符字符串解析](/backend/python/splitting-strings-by-multiple-delimiters)

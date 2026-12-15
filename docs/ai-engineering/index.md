@@ -1,5 +1,6 @@
 ---
 title: AI 工程
+description: LLM、Agent、RAG、工具协议、LangChain、AI 编程工具与模型部署
 ---
 
 # AI 工程
@@ -15,11 +16,24 @@ title: AI 工程
 
 ## Agent 与应用开发
 
-- [Agent Loop](/ai-engineering/agent-loop)
-- [LangChain](/ai-engineering/langchain)
-- [LangChain Agent](/ai-engineering/langchain-agent)
-- [LangChain Memory](/ai-engineering/langchain-memory)
-- [RAG 与 Embeddings](/ai-engineering/rag)
+- [Agent 与应用](/ai-engineering/agent/)
+- [Agent Loop](/ai-engineering/agent/agent-loop)
+- [Context Engineering](/ai-engineering/agent/context)
+- [Harness Engineering](/ai-engineering/agent/harness)
+- [Deep Agents](/ai-engineering/agent/deepagents)
+- [RAG 与 Embeddings](/ai-engineering/agent/rag)
+- [Prompt Engineering](/ai-engineering/agent/prompt)
+- [Function Calling](/ai-engineering/agent/function)
+
+## LangChain
+
+- [LangChain 基础](/ai-engineering/langchain/)
+- [OpenCode 接入 LangChain：独立长期记忆系统](/ai-engineering/langchain/opencode-custom-memory-integration)
+
+## AI 编程工具
+
+- [OpenCode Docker Server 部署](/ai-engineering/ai-coding/opencode-docker-server-deployment)
+- [Codex invalid_encrypted_content 排查](/ai-engineering/ai-coding/codex-invalid-encrypted-content-session)
 
 ## 模型部署
 

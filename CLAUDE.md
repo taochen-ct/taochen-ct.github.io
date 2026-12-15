@@ -20,10 +20,10 @@ pnpm docs:preview
 
 ## Structure
 
-- `docs/backend/`: Go and Python backend notes; Java can be added when content exists.
+- `docs/backend/`: Go, Python and Java backend notes.
 - `docs/devops/`: Docker, Linux, Nginx, shell, deployment and operations.
 - `docs/engineering/`: Git, tooling and software delivery practices.
 - `docs/data-engineering/`: Spark, Redis, databases and scheduling.
-- `docs/ai-engineering/`: LLM, Agent, RAG, protocols and model serving.
+- `docs/ai-engineering/`: LLM, Agent, RAG, protocols, LangChain, AI coding tools and model serving.
 - `docs/architecture/`: authentication, messaging and distributed systems.
 - `notes-inbox/`: unpublished source notes for future curation.
