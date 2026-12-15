@@ -21,3 +21,4 @@ Gemfile.lock
 .DS_Store
 /node_modules
 docs/.vitepress/cache/
+docs/.vitepress/dist/

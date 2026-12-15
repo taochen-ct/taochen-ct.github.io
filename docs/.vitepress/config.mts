@@ -1,127 +1,123 @@
-import {defineConfig} from 'vitepress'
+import { defineConfig } from 'vitepress'
 
-// https://vitepress.dev/reference/site-config
 export default defineConfig({
-    title: "A HA !!!",
-    description: 'Welcome to my personal blog, where I share my learnings.',
-    head: [
-        ['link', {rel: 'icon', type: 'image/png', href:"/favicon-96x96.png", sizes:"96x96"}],
-        ['link', {rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg'}],
-        ['link', {rel: 'icon', type: 'image/png', href: '/favicon.ico'}],
-        ['link', {rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png'}],
-        ['link', {rel: "manifest", href:"/site.webmanifest"}],
+  title: 'Engineering Notes',
+  description: '工程实践与技术沉淀：后端开发、基础设施、数据工程、AI 工程与系统架构。',
+  cleanUrls: true,
+  head: [
+    ['link', { rel: 'icon', type: 'image/png', href: '/favicon-96x96.png', sizes: '96x96' }],
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
+    ['link', { rel: 'apple-touch-icon', sizes: '180x180', href: '/apple-touch-icon.png' }],
+    ['link', { rel: 'manifest', href: '/site.webmanifest' }],
+  ],
+  themeConfig: {
+    search: { provider: 'local' },
+    nav: [
+      { text: '首页', link: '/' },
+      { text: '后端开发', link: '/backend/' },
+      { text: '运维与基础设施', link: '/devops/' },
+      { text: '工程实践', link: '/engineering/' },
+      { text: '数据工程', link: '/data-engineering/' },
+      { text: 'AI 工程', link: '/ai-engineering/' },
+      { text: '系统架构', link: '/architecture/' },
     ],
-    themeConfig: {
-        search: {
-            provider: 'local'
-        },
-        lastUpdated: {
-            text: "Updated at",
-            formatOptions: {
-                timeZone: "Asia/Shanghai",
-                hour12: true,
-            }
-        },
-        // https://vitepress.dev/reference/default-theme-config
-        nav: [
-            {text: 'Home', link: '/'},
-            // { text: 'Examples', link: '/markdown-examples' }
-        ],
-
-        sidebar: [
-            {
-                text: 'Golang',
-                items: [
-                    {text: 'Overview', link: '/golang'},
-                    {text: 'Garbage Collection', link: '/golang/garbage-collection'},
-                    {text: 'New and Make', link: '/golang/new-and-make'},
-                    {text: 'Goroutine & Concurrency', link: '/golang/goroutine'},
-                    {text: 'Interface', link: '/golang/interface'},
-                    {text: 'Error Handling', link: '/golang/error'},
-                    {text: 'Database', link: '/golang/database'},
-                    {text: 'HTTP Client', link: '/golang/http-client'},
-                    {text: 'Generics', link: '/golang/generics'},
-                    {text: 'Context Package', link: '/golang/context'},
-                    {text: 'Testing', link: '/golang/testing'},
-                    {text: 'gRPC', link: '/golang/grpc'},
-                    {text: 'Gin Framework', link: '/golang/gin'},
-                ]
-            },
-            {
-                text: 'Python',
-                items: [
-                    {text: 'Overview', link: '/python'},
-                    {text: 'Garbage Collection', link: '/python/garbage-collection'},
-                    {text: 'Decorator', link: '/python/decorator'},
-                    {text: 'Event Loop', link: '/python/eventloop'},
-                    {text: 'Asyncio', link: '/python/asyncio'},
-                    {text: 'Context Managers & Generators', link: '/python/context-gen'},
-                    {text: 'Advanced Asyncio', link: '/python/advanced-asyncio'},
-                    {text: 'Type Hints & Pydantic', link: '/python/typing'},
-                    {text: 'Async HTTP (httpx)', link: '/python/httpx'},
-                    {text: 'Package Management (Poetry)', link: '/python/poetry'},
-                    {text: 'Testing (pytest)', link: '/python/pytest'},
-                    {text: 'Logging', link: '/python/logging'},
-                    {text: 'Database (SQLAlchemy)', link: '/python/sqlalchemy'},
-                    {text: 'FastAPI', link: '/python/fastapi'},
-                ],
-            },
-            {
-                text: 'Docker',
-                items: [
-                    {text: 'Overview', link: '/docker'},
-                    {text: 'Container Commands', link: '/docker/container'},
-                    {text: 'Error Solutions', link: '/docker/error'},
-                    {text: 'Dockerfile', link: '/docker/dockerfile'},
-                    {text: 'Docker Compose', link: '/docker/compose'},
-                ]
-            },
-            {
-                text: 'Linux',
-                items: [
-                    {text: 'Overview', link: '/linux'},
-                    {text: 'Basic Commands', link: '/linux/commands'},
-                    {text: 'Network', link: '/linux/network'},
-                    {text: 'Systemd', link: '/linux/systemd'},
-                ]
-            },
-            {
-                text: 'AI',
-                items: [
-                    {text: 'Overview', link: '/ai'},
-                    {text: 'Transformers', link: '/ai/transformers'},
-                    {text: 'A2A Protocol', link: '/ai/a2a'},
-                    {text: 'Skill', link: '/ai/skill'},
-                    {text: 'MCP', link: '/ai/mcp'},
-                    {text: 'Harness Engineering', link: '/ai/harness'},
-                    {text: 'Context Engineering', link: '/ai/context'},
-                    {text: 'Agent Loop', link: '/ai/agent-loop'},
-                    {text: 'Deep Agents', link: '/ai/deepagents'},
-                    {text: 'LangChain', link: '/ai/langchain'},
-                    {text: 'LangChain Memory', link: '/ai/langchain-memory'},
-                    {text: 'LangChain Agent', link: '/ai/langchain-agent'},
-                    {text: 'RAG & Embeddings', link: '/ai/rag'},
-                    {text: 'Prompt Engineering', link: '/ai/prompt'},
-                    {text: 'Function Calling', link: '/ai/function'},
-                    {text: 'LLM Deployment', link: '/ai/deployment'},
-                    {text: 'Ollama', link: '/ai/ollama'},
-                    {text: 'vLLM', link: '/ai/vllm'},
-                ]
-            },
-            {
-                text: 'Review',
-                items: [
-                    {text: 'Overview', link: '/review'},
-                    {text: '3.26', link: '/review/3-26'},
-                    {text: '3.27', link: '/review/3-27'},
-                    {text: '4.2', link: '/review/4-2'},
-                    {text: '4.3', link: '/review/4-3'},
-                ],
-            },
-        ],
-
-        socialLinks: [
-            // { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
-        ]
-    }
+    sidebar: {
+      '/backend/': [
+        { text: '后端开发', link: '/backend/' },
+        { text: 'Go', collapsed: false, items: [
+          { text: '概览', link: '/backend/go/' },
+          { text: 'Context', link: '/backend/go/context' },
+          { text: 'Goroutine 与并发', link: '/backend/go/goroutine' },
+          { text: '垃圾回收', link: '/backend/go/garbage-collection' },
+          { text: 'new 与 make', link: '/backend/go/new-and-make' },
+          { text: '接口', link: '/backend/go/interface' },
+          { text: '错误处理', link: '/backend/go/error' },
+          { text: '数据库', link: '/backend/go/database' },
+          { text: 'HTTP Client', link: '/backend/go/http-client' },
+          { text: '泛型', link: '/backend/go/generics' },
+          { text: '测试', link: '/backend/go/testing' },
+          { text: 'gRPC', link: '/backend/go/grpc' },
+          { text: 'Gin', link: '/backend/go/gin' },
+        ]},
+        { text: 'Python', collapsed: false, items: [
+          { text: '概览', link: '/backend/python/' },
+          { text: 'Asyncio', link: '/backend/python/asyncio' },
+          { text: '高级 Asyncio', link: '/backend/python/advanced-asyncio' },
+          { text: 'Event Loop', link: '/backend/python/eventloop' },
+          { text: '装饰器', link: '/backend/python/decorator' },
+          { text: '上下文管理器与生成器', link: '/backend/python/context-gen' },
+          { text: '类型提示与 Pydantic', link: '/backend/python/typing' },
+          { text: 'HTTPX', link: '/backend/python/httpx' },
+          { text: 'FastAPI', link: '/backend/python/fastapi' },
+          { text: 'SQLAlchemy', link: '/backend/python/sqlalchemy' },
+          { text: 'pytest', link: '/backend/python/pytest' },
+          { text: 'Logging', link: '/backend/python/logging' },
+          { text: 'Poetry', link: '/backend/python/poetry' },
+          { text: '垃圾回收', link: '/backend/python/garbage-collection' },
+        ]},
+      ],
+      '/devops/': [
+        { text: '运维与基础设施', link: '/devops/' },
+        { text: 'Docker', collapsed: false, items: [
+          { text: '概览', link: '/devops/docker/' },
+          { text: '容器管理', link: '/devops/docker/container' },
+          { text: 'Dockerfile', link: '/devops/docker/dockerfile' },
+          { text: 'Docker Compose', link: '/devops/docker/compose' },
+          { text: '常见问题', link: '/devops/docker/error' },
+        ]},
+        { text: 'Linux', collapsed: false, items: [
+          { text: '概览', link: '/devops/linux/' },
+          { text: '常用命令', link: '/devops/linux/commands' },
+          { text: '网络', link: '/devops/linux/network' },
+          { text: 'systemd', link: '/devops/linux/systemd' },
+        ]},
+      ],
+      '/engineering/': [
+        { text: '工程实践', link: '/engineering/' },
+        { text: 'Git', items: [{ text: '分类说明', link: '/engineering/git/' }] },
+        { text: '开发工具链', items: [{ text: '分类说明', link: '/engineering/tooling/' }] },
+      ],
+      '/data-engineering/': [
+        { text: '数据工程', link: '/data-engineering/' },
+        { text: 'Spark', items: [{ text: '分类说明', link: '/data-engineering/spark/' }] },
+        { text: 'Redis', items: [{ text: '分类说明', link: '/data-engineering/redis/' }] },
+        { text: '任务调度', items: [{ text: '分类说明', link: '/data-engineering/scheduler/' }] },
+      ],
+      '/ai-engineering/': [
+        { text: 'AI 工程', link: '/ai-engineering/' },
+        { text: '基础与协议', collapsed: false, items: [
+          { text: 'Transformers', link: '/ai-engineering/transformers' },
+          { text: 'MCP', link: '/ai-engineering/mcp' },
+          { text: 'A2A', link: '/ai-engineering/a2a' },
+          { text: 'Skill', link: '/ai-engineering/skill' },
+        ]},
+        { text: 'Agent 与应用', collapsed: false, items: [
+          { text: 'Agent Loop', link: '/ai-engineering/agent-loop' },
+          { text: 'Context Engineering', link: '/ai-engineering/context' },
+          { text: 'Harness Engineering', link: '/ai-engineering/harness' },
+          { text: 'Deep Agents', link: '/ai-engineering/deepagents' },
+          { text: 'LangChain', link: '/ai-engineering/langchain' },
+          { text: 'LangChain Agent', link: '/ai-engineering/langchain-agent' },
+          { text: 'LangChain Memory', link: '/ai-engineering/langchain-memory' },
+          { text: 'RAG', link: '/ai-engineering/rag' },
+          { text: 'Prompt Engineering', link: '/ai-engineering/prompt' },
+          { text: 'Function Calling', link: '/ai-engineering/function' },
+        ]},
+        { text: '模型部署', collapsed: false, items: [
+          { text: 'LLM Deployment', link: '/ai-engineering/deployment' },
+          { text: 'Ollama', link: '/ai-engineering/ollama' },
+          { text: 'vLLM', link: '/ai-engineering/vllm' },
+        ]},
+      ],
+      '/architecture/': [
+        { text: '系统架构', link: '/architecture/' },
+        { text: '身份认证', items: [{ text: '分类说明', link: '/architecture/authentication/' }] },
+        { text: '消息系统', items: [{ text: '分类说明', link: '/architecture/messaging/' }] },
+        { text: '分布式系统', items: [{ text: '分类说明', link: '/architecture/distributed-systems/' }] },
+      ],
+    },
+    outline: { level: [2, 3] },
+    docFooter: { prev: '上一篇', next: '下一篇' },
+    lastUpdated: { text: '最后更新于' },
+  },
 })
