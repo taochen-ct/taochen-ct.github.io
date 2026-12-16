@@ -94,6 +94,9 @@ export default defineConfig({
       ],
       '/engineering/': [
         { text: '工程实践', link: '/engineering/' },
+        { text: 'AI 辅助研发', collapsed: false, items: [
+          { text: 'AI 辅助研发工程实践标准', link: '/engineering/ai-assisted-development-standard' },
+        ]},
         { text: 'Git', collapsed: false, items: [
           { text: '分类说明', link: '/engineering/git/' },
           { text: 'Git Worktree 管理', link: '/engineering/git/git-worktree-management' },
