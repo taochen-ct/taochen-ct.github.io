@@ -17,11 +17,11 @@ tags:
 
 离线部署要解决四类物料：**系统软件包、容器镜像、Helm Chart / YAML、二进制工具**。
 
-| 方式 | 适合场景 |
-|---|---|
+| 方式                     | 适合场景                 |
+| ------------------------ | ------------------------ |
 | kubeadm + Harbor（本文） | 想掌握细节、可控性要求高 |
-| Kubespray offline | 节点多、团队熟悉 Ansible |
-| KubeKey / sealos | 追求快速交付 |
+| Kubespray offline        | 节点多、团队熟悉 Ansible |
+| KubeKey / sealos         | 追求快速交付             |
 
 三条原则：
 

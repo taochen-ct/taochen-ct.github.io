@@ -175,7 +175,7 @@ apiVersion: kubeadm.k8s.io/v1beta4
 kind: ClusterConfiguration
 kubernetesVersion: v1.37.4
 controlPlaneEndpoint: k8s-api.od.com:6443
-imageRepository: registry.k8s.io   # 离线环境改为 harbor.od.com/k8s
+imageRepository: registry.k8s.io # 离线环境改为 harbor.od.com/k8s
 networking:
   podSubnet: 10.244.0.0/16
   serviceSubnet: 10.96.0.0/16
@@ -231,10 +231,10 @@ curl -LO $BASE/custom-resources.yaml
 ```yaml
 spec:
   calicoNetwork:
-    linuxDataplane: Nftables      # 与 kube-proxy 模式保持一致
+    linuxDataplane: Nftables # 与 kube-proxy 模式保持一致
     ipPools:
       - name: default-ipv4-ippool
-        cidr: 10.244.0.0/16       # 与 podSubnet 一致
+        cidr: 10.244.0.0/16 # 与 podSubnet 一致
         blockSize: 26
         encapsulation: VXLANCrossSubnet
         natOutgoing: Enabled
@@ -299,11 +299,11 @@ kubectl wait --timeout=5m -n envoy-gateway-system deploy/envoy-gateway --for=con
 
 Gateway API 按角色拆分资源：
 
-| 资源 | 谁维护 | 作用 |
-|---|---|---|
-| GatewayClass | 基础设施 | 指定由哪个控制器实现 |
-| Gateway | 运维 | 监听端口、域名、证书 |
-| HTTPRoute | 业务开发 | 路径、请求头匹配，转发与灰度 |
+| 资源         | 谁维护   | 作用                         |
+| ------------ | -------- | ---------------------------- |
+| GatewayClass | 基础设施 | 指定由哪个控制器实现         |
+| Gateway      | 运维     | 监听端口、域名、证书         |
+| HTTPRoute    | 业务开发 | 路径、请求头匹配，转发与灰度 |
 
 示例应用与网关：
 

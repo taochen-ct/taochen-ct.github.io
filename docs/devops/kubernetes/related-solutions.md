@@ -15,15 +15,15 @@ tags:
 
 ## 1. 故障速查
 
-| 现象 | 优先检查 |
-|---|---|
-| Pending | 资源不足、污点、PVC 未绑定（看 Events） |
-| ImagePullBackOff | 镜像名、`hosts.toml`、证书、仓库权限 |
-| CrashLoopBackOff | `logs --previous`、探针、配置 |
-| OOMKilled | 内存 limit、JVM 堆参数 |
-| NotReady | kubelet、containerd、CNI、磁盘压力 |
-| Gateway 无 ADDRESS | MetalLB 地址池、LoadBalancer Service |
-| HTTPRoute 不生效 | `status.conditions`、`allowedRoutes`、跨命名空间引用是否有 ReferenceGrant |
+| 现象               | 优先检查                                                                  |
+| ------------------ | ------------------------------------------------------------------------- |
+| Pending            | 资源不足、污点、PVC 未绑定（看 Events）                                   |
+| ImagePullBackOff   | 镜像名、`hosts.toml`、证书、仓库权限                                      |
+| CrashLoopBackOff   | `logs --previous`、探针、配置                                             |
+| OOMKilled          | 内存 limit、JVM 堆参数                                                    |
+| NotReady           | kubelet、containerd、CNI、磁盘压力                                        |
+| Gateway 无 ADDRESS | MetalLB 地址池、LoadBalancer Service                                      |
+| HTTPRoute 不生效   | `status.conditions`、`allowedRoutes`、跨命名空间引用是否有 ReferenceGrant |
 
 ## 2. 证书续期
 
@@ -74,11 +74,11 @@ sudo systemctl daemon-reload && sudo systemctl restart kubelet
 
 原教程终章提出用 Telegraf + InfluxDB 替代 Prometheus。对 K8S 集群本身，目前更推荐下面的组合，生态和现成看板更完整；已有 InfluxDB 体系的场景可以继续沿用。
 
-| 类型 | 方案 |
-|---|---|
+| 类型       | 方案                                                       |
+| ---------- | ---------------------------------------------------------- |
 | 指标与告警 | kube-prometheus-stack（Prometheus、Alertmanager、Grafana） |
-| 日志 | Loki，或需要全文检索时用 ELK |
-| 链路追踪 | OpenTelemetry 采集 + Jaeger 展示 |
+| 日志       | Loki，或需要全文检索时用 ELK                               |
+| 链路追踪   | OpenTelemetry 采集 + Jaeger 展示                           |
 
 ```bash
 helm repo add prometheus-community https://prometheus-community.github.io/helm-charts
