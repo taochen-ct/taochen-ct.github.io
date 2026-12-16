@@ -80,6 +80,14 @@ export default defineConfig({
           { text: '多前端路径前缀与 SPA 路由', link: '/devops/nginx/multiple-spa-prefix-routing' },
           { text: '反向代理与 URI 重写', link: '/devops/nginx/reverse-proxy-and-uri-rewriting' },
         ]},
+        { text: 'Kubernetes', collapsed: false, items: [
+          { text: '概览与目录', link: '/devops/kubernetes/' },
+          { text: '概述与版本规划', link: '/devops/kubernetes/overview-and-version-planning' },
+          { text: '在线部署', link: '/devops/kubernetes/online-deployment' },
+          { text: '离线部署', link: '/devops/kubernetes/offline-deployment' },
+          { text: '常用操作命令', link: '/devops/kubernetes/common-commands' },
+          { text: '相关方案', link: '/devops/kubernetes/related-solutions' },
+        ]},
         { text: 'Shell', collapsed: false, items: [
           { text: 'sh 与 bash 的 pipefail 差异', link: '/devops/shell/sh-vs-bash-pipefail' },
         ]},

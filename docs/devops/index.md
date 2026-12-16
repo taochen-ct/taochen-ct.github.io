@@ -4,7 +4,7 @@ title: 运维与基础设施
 
 # 运维与基础设施
 
-聚焦应用交付和运行环境：容器、镜像、Linux 系统、网络、反向代理与服务管理。
+聚焦应用交付和运行环境：容器、镜像、Kubernetes、Linux 系统、网络、反向代理与服务管理。
 
 ## Docker
 
@@ -32,6 +32,15 @@ title: 运维与基础设施
 - [Nginx 技术笔记](/devops/nginx/)
 - [多前端路径前缀与 SPA 路由](/devops/nginx/multiple-spa-prefix-routing)
 - [反向代理、URI 重写与静态资源路由](/devops/nginx/reverse-proxy-and-uri-rewriting)
+
+## Kubernetes
+
+- [Kubernetes 部署与运维系列](/devops/kubernetes/)
+- [概述与版本规划](/devops/kubernetes/overview-and-version-planning)
+- [在线部署](/devops/kubernetes/online-deployment)
+- [离线部署](/devops/kubernetes/offline-deployment)
+- [常用操作命令](/devops/kubernetes/common-commands)
+- [相关方案](/devops/kubernetes/related-solutions)
 
 ## Shell
 
